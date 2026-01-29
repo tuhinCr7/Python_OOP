@@ -1,6 +1,7 @@
 class Employee:
     
     def __init__(self,name,salary,designation):
+        print("Thanks for creating an object")
         self.name=name
         self.salary=salary
         self.designation=designation
